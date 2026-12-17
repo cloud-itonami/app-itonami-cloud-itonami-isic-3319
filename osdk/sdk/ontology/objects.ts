@@ -1,6 +1,6 @@
-export { AuditLedgerEntry } from './objects/AuditLedgerEntry.js';
-export { RepairJob } from './objects/RepairJob.js';
-export { RepairProposal } from './objects/RepairProposal.js';
-export { RepairTechnician } from './objects/RepairTechnician.js';
-export { SafetyConcern } from './objects/SafetyConcern.js';
-export { ShopSchedule } from './objects/ShopSchedule.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { Isic3319ConceptNode } from './objects/Isic3319ConceptNode.js';
+export { Isic3319CrosswalkEdge } from './objects/Isic3319CrosswalkEdge.js';
+export { Isic3319Receipt } from './objects/Isic3319Receipt.js';
+export { Isic3319SchemeEntry } from './objects/Isic3319SchemeEntry.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
